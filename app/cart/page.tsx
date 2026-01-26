@@ -1,3 +1,5 @@
+'use client';
+
 import { useCart } from "../context/cartContext";
 
 export default function CartPage() {

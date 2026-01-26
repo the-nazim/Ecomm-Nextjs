@@ -2,6 +2,7 @@ import './globals.css';
 import { CartProvider } from './context/cartContext';
 import { title } from 'process';
 import React from 'react';
+import Navbar from './components/Navbar';
 
 export const metadata = {
   title: 'E-Commerce App',
@@ -16,7 +17,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body>
-        <CartProvider>{children}</CartProvider>
+        <CartProvider>
+          <Navbar />
+          {children}
+        </CartProvider>
       </body>
     </html>
   );

@@ -8,7 +8,7 @@ type CartContextType = {
     addToCart: (product: Product) => void;
 };
 
-const CartContext = createContext<CartContextType | undefined>(undefined);
+const CartContext = createContext<CartContextType | null>(null);
 
 export function CartProvider({ children }: { children: ReactNode}) {
     const [cart, setCart] = useState<CartItem[]>([]);

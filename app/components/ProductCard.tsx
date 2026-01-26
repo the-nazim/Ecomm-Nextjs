@@ -23,12 +23,9 @@ export default function ProductCard({ product}: Props) {
             View
             </Link>
 
-            {/* ✅ 2. Button goes inside JSX */}
-            <button
-            onClick={() => addToCart(product)}
-            className="bg-black text-white px-3 py-1 rounded"
-            >
-            Add to Cart
+            <button onClick={() => addToCart(product)}
+                className="bg-black text-white px-3 py-1 rounded">
+                Add to Cart
             </button>
         </div>
         </div>
