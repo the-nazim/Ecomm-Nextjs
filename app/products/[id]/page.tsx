@@ -1,11 +1,12 @@
-import { useRouter } from "next/router";
-import { useEffect, useState } from "react";
-import { Product } from "../types";
-import { fetchProductsById } from "../utils/api";
+'use client';
 
-export default function ProductDetils() {
-    const router = useRouter();
-    const { id } = router.query;
+import { useParams } from "next/navigation";
+import { useEffect, useState } from "react";
+import { Product } from "../../types";
+import { fetchProductsById } from "../../utils/api";
+
+export default function ProductDetails() {
+    const { id } = useParams<{ id: string }>();
     const [product, setProduct] = useState<Product | null>(null);
 
     useEffect(() => {
@@ -16,7 +17,7 @@ export default function ProductDetils() {
 
     return (
         <div className="p-4">
-            <img src={product.image} alt={product.title} className="w-64 h-64"/>
+            <img src={product.thumbnail} alt={product.title} className="w-64 h-64"/>
             <h1>{product.title}</h1>
             <p>{product.description}</p>
             <p>${product.price}</p>

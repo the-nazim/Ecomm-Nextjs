@@ -10,7 +10,7 @@ export default function ProductCard({ product}: Props) {
     return (
         <div className="border p-4 rounded">
         <img
-            src={product.image}
+            src={product.thumbnail}
             alt={product.title}
             className="w-full h-40 object-contain"
         />
